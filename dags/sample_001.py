@@ -1,7 +1,7 @@
 from datetime import datetime
 
-from airflow import DAG
-from airflow.operators.empty import EmptyOperator
+from airflow.sdk import DAG
+from airflow.providers.standard.operators.empty import EmptyOperator
 from pendulum import timezone
 
 with DAG(
@@ -11,7 +11,7 @@ with DAG(
     default_args={
         "owner": "data.engineering",
     },
-    schedule_interval="@daily",
+    schedule="@daily",
 ) as dag:
     jobs = {
         "start": EmptyOperator(task_id="start"),
