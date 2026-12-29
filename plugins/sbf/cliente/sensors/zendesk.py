@@ -1,5 +1,5 @@
-from airflow.hooks.base import BaseHook
-from airflow.models.connection import Connection
+from airflow.sdk import BaseHook
+from airflow.sdk import Connection
 from requests import request
 from requests.exceptions import HTTPError
 from time import sleep

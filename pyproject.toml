@@ -7,11 +7,12 @@ readme = "README.md"
 packages = [{include = "airflow_basic_hook"}]
 
 [tool.poetry.dependencies]
-python = "^3.10"
-apache-airflow = "^2.5.3"
-black = "^23.3.0"
-isort = "^5.12.0"
-autoflake = "^2.1.1"
+python = ">=3.12,<3.14"
+apache-airflow = "^3.4.1"
+apache-airflow-providers-standard = "^1.23.0"
+black = "^26.12.0"
+isort = "^9.0.2"
+autoflake = "^2.4.0"
 
 
 [build-system]
